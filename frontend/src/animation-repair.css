@@ -1,0 +1,30 @@
+/* Isolated dashboard restoration overrides */
+.sidebar .navbtn.selected{color:#fff!important;background:transparent!important;box-shadow:none!important}
+.sidebar .navbtn.selected .navglow{background:#F28C28!important;box-shadow:0 4px 14px #0002!important}
+.sidebar .navbtn:not(.selected):hover{background:#F28C28!important;color:#fff!important}
+.repair-playback{margin-bottom:4px}
+.repair-track{flex:1;min-width:90px;height:7px;background:#e0ebe5;border-radius:12px;overflow:hidden}
+.repair-track>div{height:100%;background:#F28C28;transition:width .3s linear;border-radius:12px}
+.repair-playback small{flex-basis:100%;color:#526d62}
+
+/* CLEAN DASHBOARD - NO PHOTOGRAPHS */
+
+
+.chart, .bi-plot {
+    background-image: none !important;
+    background-color: #FFFFFF !important;
+}
+
+.sidebar .navbtn.selected .navglow {
+    background: #F28C28 !important;
+}
+
+.sidebar .navbtn.selected {
+    color: #FFFFFF !important;
+}
+
+.sidebar .navbtn:hover {
+    background-color: #F28C28 !important;
+    color: #FFFFFF !important;
+}
+
